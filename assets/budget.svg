@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="456" viewBox="0 0 1200 456" role="img">
+<title>Simulated cumulative gains by budget. Numbers mark counts found at five, ten and twenty percent.</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}.serif{font-family:Georgia,'Times New Roman',serif}</style>
+<rect x="0" y="0" width="1200" height="456" rx="0" fill="#093B35"/><text x="47" y="55" font-size="32" fill="#F9F6E9" font-weight="700" text-anchor="start" class="serif" letter-spacing="0">What does a larger call budget buy?</text>
+<text x="48" y="95" font-size="21" fill="#C2D9CA" font-weight="400" text-anchor="start" class="" letter-spacing="0">Share of the 207 simulated departures on each list</text>
+<path d="M90 375 L940 375" fill="none" stroke="#336156" stroke-width="1" stroke-dasharray="none"/>
+<text x="76" y="381" font-size="17" fill="#F9F6E9" font-weight="400" text-anchor="end" class="mono" letter-spacing="0">0%</text>
+<path d="M90 300 L940 300" fill="none" stroke="#336156" stroke-width="1" stroke-dasharray="none"/>
+<text x="76" y="306" font-size="17" fill="#F9F6E9" font-weight="400" text-anchor="end" class="mono" letter-spacing="0">25%</text>
+<path d="M90 225 L940 225" fill="none" stroke="#336156" stroke-width="1" stroke-dasharray="none"/>
+<text x="76" y="231" font-size="17" fill="#F9F6E9" font-weight="400" text-anchor="end" class="mono" letter-spacing="0">50%</text>
+<path d="M90 150 L940 150" fill="none" stroke="#336156" stroke-width="1" stroke-dasharray="none"/>
+<text x="76" y="156" font-size="17" fill="#F9F6E9" font-weight="400" text-anchor="end" class="mono" letter-spacing="0">75%</text>
+<path d="M90 375 L940 225" fill="none" stroke="#F4CC94" stroke-width="3" stroke-dasharray="8 6"/>
+<polyline points="90,375.0 107,353.3 124,335.9 141,325.7 158,312.7 175,309.8 192,304.0 209,298.2 226,288.0 243,280.8 260,277.9 277,270.7 294,267.8 311,262.0 328,254.7 345,248.9 362,240.2 379,237.3 396,233.0 413,228.6 430,222.8 447,222.8 464,215.6 481,215.6 498,214.1 515,209.8 532,208.3 549,201.1 566,196.7 583,192.4 600,188.0 617,185.1 634,183.7 651,182.2 668,179.3 685,176.4 702,169.2 719,163.4 736,162.0 753,162.0 770,157.6 787,154.7 804,151.8 821,146.0 838,141.7 855,140.2 872,138.8 889,135.9 906,133.0 923,130.1 940,128.6" fill="none" stroke="#85F8C1" stroke-width="4"/><text x="175" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">5%</text>
+<path d="M175 309.7826086956522 L175 375" fill="none" stroke="#678C7B" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="175" cy="309.7826086956522" r="7" fill="#85F8C1"/><text x="170" y="290.7826086956522" font-size="17" fill="#F9F6E9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">45 found</text>
+<text x="260" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">10%</text>
+<path d="M260 277.8985507246377 L260 375" fill="none" stroke="#678C7B" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="260" cy="277.8985507246377" r="7" fill="#85F8C1"/><text x="255" y="258.8985507246377" font-size="17" fill="#F9F6E9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">67 found</text>
+<text x="430" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">20%</text>
+<path d="M430 222.82608695652172 L430 375" fill="none" stroke="#678C7B" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="430" cy="222.82608695652172" r="7" fill="#85F8C1"/><text x="425" y="203.82608695652172" font-size="17" fill="#F9F6E9" font-weight="700" text-anchor="middle" class="" letter-spacing="0">105 found</text>
+<text x="600" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">30%</text>
+<text x="770" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">40%</text>
+<text x="940" y="404" font-size="18" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="mono" letter-spacing="0">50%</text>
+<text x="966" y="135.6231884057971" font-size="21" fill="#85F8C1" font-weight="700" text-anchor="start" class="" letter-spacing="0">Risk ranking</text>
+<text x="966" y="232" font-size="21" fill="#F4CC94" font-weight="700" text-anchor="start" class="" letter-spacing="0">Random list</text>
+<text x="515" y="440" font-size="19" fill="#F9F6E9" font-weight="400" text-anchor="middle" class="" letter-spacing="0">Share of accounts contacted</text>
+
+</svg>

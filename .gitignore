@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+.vscode/
+.idea/
+.DS_Store
+*.csv
+*.pdf
+*.pptx
+*.xlsx
+*.ipynb
+*.parquet
+*.pkl
+*.joblib
+data/
+out/
