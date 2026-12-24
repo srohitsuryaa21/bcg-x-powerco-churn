@@ -2,6 +2,8 @@
 
 # PowerCo customer churn and retention
 
+**[Try the live demo](https://srohitsuryaa21.github.io/bcg-x-powerco-churn/)**
+
 [![Checks](https://github.com/srohitsuryaa21/bcg-x-powerco-churn/actions/workflows/checks.yml/badge.svg)](https://github.com/srohitsuryaa21/bcg-x-powerco-churn/actions/workflows/checks.yml) &nbsp; **Synthetic data only** &nbsp; / &nbsp; Random forest &nbsp; / &nbsp; Python 3.14
 
 **A model can get 93.1% of these predictions right and still miss everyone who leaves.** Simply predict that every customer stays. For a team with limited time, a better question is how many future departures it can reach with the calls it can afford.
