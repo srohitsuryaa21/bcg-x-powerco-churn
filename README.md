@@ -1,5 +1,7 @@
 ![PowerCo. Who gets a call? In a synthetic holdout, a 300-account list included 67 of 207 departures.](assets/cover.svg)
 
+<img src="demo/logo.svg" width="76" height="76" alt="">
+
 # PowerCo customer churn and retention
 
 **[Try the live demo](https://srohitsuryaa21.github.io/bcg-x-powerco-churn/)**
