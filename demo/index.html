@@ -5,9 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PowerCo Churn · Live demo</title>
 <meta name="description" content="Choose how many customers to call and see how many departures a churn model reaches.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23f5a3ff'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23ff4d1f'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="kit.css">
-<style>:root{--accent:#f5a3ff}</style>
 </head>
 <body>
 <header class="top"><i></i><b>PowerCo Churn</b><span>Live demo · Synthetic customers</span>
@@ -25,7 +24,7 @@
 <section class="stage">
 <div class="card" style="flex:none"><div id="stats"></div></div>
 <div class="row fill">
-<div class="card" style="flex:1.5;display:flex;flex-direction:column"><div class="head"><h2>Every dot is a customer</h2><small>top left = most likely to leave</small></div><div style="flex:1;min-height:0;position:relative"><canvas id="field" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="3,000 customers in ranked order"></canvas></div><div class="key" style="margin-top:12px"><span><i class="sw" style="background:#f5a3ff"></i>called and leaving</span><span><i class="sw" style="background:#8a8578"></i>called, would have stayed</span><span><i class="sw" style="background:#eb6263"></i>leaving, not called</span></div></div>
+<div class="card" style="flex:1.5;display:flex;flex-direction:column"><div class="head"><h2>Every dot is a customer</h2><small>top left = most likely to leave</small></div><div style="flex:1;min-height:0;position:relative"><canvas id="field" style="position:absolute;inset:0;width:100%;height:100%" role="img" aria-label="3,000 customers in ranked order"></canvas></div><div class="key" style="margin-top:12px"><span><i class="sw" style="background:var(--s1)"></i>called and leaving</span><span><i class="sw" style="background:#8a8578"></i>called, would have stayed</span><span><i class="sw" style="background:var(--s2)"></i>leaving, not called</span></div></div>
 <div class="card" style="display:flex;flex-direction:column"><div class="head"><h2>Departures reached</h2><small><button class="tblbtn" data-table="#gain">Show table</button></small></div><div id="gain"></div><div class="key" style="margin-top:8px"><span><i class="sw" style="background:var(--s1)"></i>model’s list</span><span><i class="sw" style="background:#99958c"></i>random list</span></div></div>
 </div>
 </section>

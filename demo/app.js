@@ -11,7 +11,7 @@ function field() {
   const c = cv.getContext('2d'), show = $('#show').checked; c.scale(d, d);
   R.forEach((r, i) => {
     const on = i < calls, left = show && r[2];
-    c.fillStyle = left ? (on ? '#f5a3ff' : '#eb6263') : on ? '#8a8578' : '#33322d';
+    c.fillStyle = left ? (on ? '#ff4d1f' : '#ece8df') : on ? '#8a8578' : '#33322d';
     c.beginPath(); c.arc((i % cols + .5) * geo.sx, (Math.floor(i / cols) + .5) * sy, sy * (left ? .42 : .3), 0, 7); c.fill();
   });
 }
